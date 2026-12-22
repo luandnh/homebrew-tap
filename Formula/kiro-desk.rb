@@ -1,20 +1,20 @@
 class KiroDesk < Formula
   desc "Native Rust web workspace and ACP server for kiro-cli"
   homepage "https://github.com/luandnh/kiro-desk"
-  version "1.4.0"
+  version "1.4.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/luandnh/kiro-desk/releases/download/v#{version}/kiro-desk-macos-arm64.tar.gz"
-      sha256 "c3cb348c4d6c9611b9fc3c9ebcdb101be0b75fd2853c8da726286dce9a5d6913"
+      sha256 "79df956f23faf87eec33633c5389497f69cbfc7d7d0df6192adfcc84b5ddd70d"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/luandnh/kiro-desk/releases/download/v#{version}/kiro-desk-linux-x64.tar.gz"
-      sha256 "8e8cd568fddc43be1a7e7af86bbf87009818c33cbb5bc0fc4cae96a211dd559d"
+      sha256 "85abe3fa85de4c2f85b8db930e1983f23726c277a76a7d6dbf292412e99e101a"
     end
   end
 
