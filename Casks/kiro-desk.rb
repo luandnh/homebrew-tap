@@ -1,6 +1,6 @@
 cask "kiro-desk" do
-  version "1.5.0"
-  sha256 "f29783e7c8c85d300b46f9170e2d9ca01e9301b73045a712e195b56a3cd38804"
+  version "1.5.1"
+  sha256 "8b1b9a3aa5f85c0c51562191941a288ca9b2ea521c4af730ac4cfca3b5bf32eb"
 
   url "https://github.com/luandnh/kiro-desk/releases/download/v#{version}/Kiro.Desk_#{version}_aarch64.dmg",
       verified: "github.com/luandnh/kiro-desk/"
